@@ -137,6 +137,15 @@ dotnet run --project InitializeNL.PgPartitionSmith.Cli -- \
 | `MappedFrom<T>(expression)` | Map entity property for `EnsurePartitionAsync<T>()` |
 | `WithSchema(string)` | PostgreSQL schema (default: `public`) |
 
+## Partsmith Ecosystem
+
+Partsmith provides two complementary approaches to PostgreSQL partitioning:
+
+| Project | Approach | Best for |
+|---------|----------|----------|
+| **PgPartitionSmith** *(this repo)* | Application-side .NET 10+ library, ASP.NET hosting & CLI | .NET applications and **managed PostgreSQL** (AWS RDS, Azure Database for PostgreSQL, Google Cloud SQL, Neon, Supabase) where custom C extensions cannot be installed. |
+| **[partsmith](https://github.com/pg-partsmith/partsmith)** *(PostgreSQL extension)* | In-database PostgreSQL 14–18 C + PL/pgSQL extension | Self-hosted, Docker, or Kubernetes PostgreSQL where you want transparent JIT `INSERT` partitioning across any language or client without application changes. |
+
 ## License
 
 [MIT](LICENSE)

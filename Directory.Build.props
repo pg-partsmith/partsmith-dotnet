@@ -4,8 +4,8 @@
     <Authors>Frank Hommers</Authors>
     <Company>Initialize</Company>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/initialize-nl/pg-partition-smith</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/initialize-nl/pg-partition-smith</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/pg-partsmith/partsmith-dotnet</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/pg-partsmith/partsmith-dotnet</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
 
